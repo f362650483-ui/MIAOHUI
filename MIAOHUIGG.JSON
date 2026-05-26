@@ -1,8 +1,8 @@
 {
   "enabled": true,
   "id": "2026-05-26-001",
-  "version": "v254",
-  "title": "妙绘AI更新公告",
-  "content": "独立版已改为 WebView2，并新增公告功能。",
+  "version": "",
+  "title": "妙绘AI公告",
+  "content": "gpt-image-2模型维护中，正在修复，建议暂时使用gpt-image-vip模型",
   "link": ""
 }
